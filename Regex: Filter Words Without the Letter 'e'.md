@@ -14,7 +14,13 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
+```
+a = [1, 2, 3, 4, 5]
+
+print(sum(a))
+```
 ## Output
+<img width="1422" height="376" alt="image" src="https://github.com/user-attachments/assets/93cf4505-f91b-45e8-a430-8dffc174ff00" />
 
 ## Result
+thus the program is executed successfully
